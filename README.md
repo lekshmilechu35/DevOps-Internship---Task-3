@@ -88,8 +88,6 @@ Learned the fundamentals of Infrastructure as Code, Terraform providers, resourc
 
 Elevate Labs – DevOps Internship  
 
-Task 3: Infrastructure as Code (IaC) with Terraform
-
 Name:Lekshmi A
 
 
